@@ -2,65 +2,37 @@ import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/univer
 
 // Add microlessons here, in the order they should be delivered
 
-concepts = new Template.Microlesson {
-  friendlyName = "Concepts"
-  dirName = "concepts"
+gitConcepts = new Template.Microlesson {
+  friendlyName = "Git Concepts"
+  dirName = "git-concepts"
   type = "Content"
   videoUrl = ""
 }
 
-fundamentals = new Template.Microlesson {
-  friendlyName = "Fundamentals"
-  dirName = "fundamentals"
+githubConcepts = new Template.Microlesson {
+  friendlyName = "GitHub Concepts"
+  dirName = "github-concepts"
   type = "Content"
   videoUrl = ""
 }
 
-theFileSystem = new Template.Microlesson {
-  friendlyName = "The File System"
-  dirName = "the-file-system"
+githubFundamentals = new Template.Microlesson {
+  friendlyName = "GitHub Fundamentals"
+  dirName = "github-fundamentals"
   type = "Content"
   videoUrl = ""
 }
 
-navigatingTheFileSystem = new Template.Microlesson {
-  friendlyName = "Navigating the File System"
-  dirName = "navigating-the-file-system"
+gitFundamentals = new Template.Microlesson {
+  friendlyName = "Git Fundamentals"
+  dirName = "git-fundamentals"
   type = "Content"
   videoUrl = ""
 }
 
-manipulatingTheFileSystem = new Template.Microlesson {
-  friendlyName = "Manipulating the File System"
-  dirName = "manipulating-the-file-system"
-  type = "Content"
-  videoUrl = ""
-}
-
-theShell = new Template.Microlesson {
-  friendlyName = "The Shell"
-  dirName = "the-shell"
-  type = "Content"
-  videoUrl = ""
-}
-
-whatIsACommand = new Template.Microlesson {
-  friendlyName = "What Is a Command"
-  dirName = "what-is-a-command"
-  type = "Content"
-  videoUrl = ""
-}
-
-theManCommand = new Template.Microlesson {
-  friendlyName = "The man Command"
-  dirName = "the-man-command"
-  type = "Content"
-  videoUrl = ""
-}
-
-flags = new Template.Microlesson {
-  friendlyName = "Flags"
-  dirName = "flags"
+gitFlow = new Template.Microlesson {
+  friendlyName = "Git Flow"
+  dirName = "git-flow"
   type = "Content"
   videoUrl = ""
 }

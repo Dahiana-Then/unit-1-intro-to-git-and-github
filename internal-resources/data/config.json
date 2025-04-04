@@ -4,8 +4,8 @@
     "name": "modular-curriculum-all-courses"
   },
   "repo": {
-    "friendlyName": "Intro to the CLI",
-    "name": "intro-to-the-cli",
+    "friendlyName": "Intro to Git and GitHub",
+    "name": "intro-to-git-and-github",
     "type": "Lesson"
   },
   "courses": [
@@ -14,149 +14,32 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Concepts",
-          "dirName": "concepts",
+          "friendlyName": "Git Concepts",
+          "dirName": "git-concepts",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Fundamentals",
-          "dirName": "fundamentals",
+          "friendlyName": "GitHub Concepts",
+          "dirName": "github-concepts",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "The File System",
-          "dirName": "the-file-system",
+          "friendlyName": "GitHub Fundamentals",
+          "dirName": "github-fundamentals",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Navigating the File System",
-          "dirName": "navigating-the-file-system",
+          "friendlyName": "Git Fundamentals",
+          "dirName": "git-fundamentals",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Manipulating the File System",
-          "dirName": "manipulating-the-file-system",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The Shell",
-          "dirName": "the-shell",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "What Is a Command",
-          "dirName": "what-is-a-command",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The man Command",
-          "dirName": "the-man-command",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Flags",
-          "dirName": "flags",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Tree",
-          "dirName": "tree",
-          "type": "Content",
-          "videoUrl": ""
-        }
-      ],
-      "isHeaderShown": true,
-      "isHeaderModuleNavShown": true,
-      "isHeaderHomeNavShown": true,
-      "isHeaderMicrolessonNavShown": true,
-      "isHeaderMicrolessonVideoLinkShown": true,
-      "isHeaderNavSettingsShown": true,
-      "isFooterCopyrightShown": true,
-      "isFooterLessonNavShown": true,
-      "isStickyNavSettingShown": true,
-      "isStickyNavAllowed": true,
-      "isFixedNavAllowed": true,
-      "isStickyNavDefault": true,
-      "isStickyNavForcedDefault": false,
-      "isFixedNavForcedDefault": false,
-      "isDarkModeSettingShown": true,
-      "isDarkModeAllowed": true,
-      "isLightModeAllowed": true,
-      "isLightModeDefault": true,
-      "isLightModeForcedDefault": false,
-      "isDarkModeForcedDefault": false,
-      "isActivityTimeShown": true
-    },
-    {
-      "name": "fws",
-      "logoUrl": "",
-      "microlessons": [
-        {
-          "friendlyName": "Concepts",
-          "dirName": "concepts",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Fundamentals",
-          "dirName": "fundamentals",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The File System",
-          "dirName": "the-file-system",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Navigating the File System",
-          "dirName": "navigating-the-file-system",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Manipulating the File System",
-          "dirName": "manipulating-the-file-system",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The Shell",
-          "dirName": "the-shell",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "What Is a Command",
-          "dirName": "what-is-a-command",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The man Command",
-          "dirName": "the-man-command",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Flags",
-          "dirName": "flags",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Tree",
-          "dirName": "tree",
+          "friendlyName": "Git Flow",
+          "dirName": "git-flow",
           "type": "Content",
           "videoUrl": ""
         }
@@ -188,67 +71,37 @@
       "logoUrl": "",
       "microlessons": [
         {
-          "friendlyName": "Concepts",
-          "dirName": "concepts",
+          "friendlyName": "Git Concepts",
+          "dirName": "git-concepts",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Fundamentals",
-          "dirName": "fundamentals",
+          "friendlyName": "GitHub Concepts",
+          "dirName": "github-concepts",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "The File System",
-          "dirName": "the-file-system",
+          "friendlyName": "GitHub Fundamentals",
+          "dirName": "github-fundamentals",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Navigating the File System",
-          "dirName": "navigating-the-file-system",
+          "friendlyName": "Git Fundamentals",
+          "dirName": "git-fundamentals",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Manipulating the File System",
-          "dirName": "manipulating-the-file-system",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The Shell",
-          "dirName": "the-shell",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "What Is a Command",
-          "dirName": "what-is-a-command",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "The man Command",
-          "dirName": "the-man-command",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Flags",
-          "dirName": "flags",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Tree",
-          "dirName": "tree",
+          "friendlyName": "Git Flow",
+          "dirName": "git-flow",
           "type": "Content",
           "videoUrl": ""
         }
       ],
-      "isHeaderShown": false,
+      "isHeaderShown": true,
       "isHeaderModuleNavShown": true,
       "isHeaderHomeNavShown": true,
       "isHeaderMicrolessonNavShown": true,

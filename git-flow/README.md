@@ -52,6 +52,12 @@ The `-A` flag in `git add -A` will add all of the files in the repo that we are 
 git add index.html
 ```
 
+> 📝 Another common command is `git add .` (with a dot). While similar to `git add -A`, there's a key difference:
+> - `git add -A` stages ALL changes in the entire repository, regardless of your current directory
+> - `git add .` only stages changes in your current directory and its subdirectories
+> 
+> For most cases, both commands will work the same way if you're in the root directory of your project. However, if you're in a subdirectory, `git add .` will only stage changes from that directory down.
+
 When doing collaborative coding, it will become clearer why not adding every single file at once can be beneficial. For now, `git add -A` will work great!
 
 Continuing the rocket analogy, running the `git add -A` command puts the payload next to the rocket to be loaded. Nothing is finalized yet; changes could still be made, but preparations are happening.

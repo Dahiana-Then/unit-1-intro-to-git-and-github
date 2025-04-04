@@ -50,7 +50,7 @@ You'll follow these steps any time you want to make a copy of a project that alr
 Navigate to the parent directory where you want the cloned directory to exist:
 
 ```bash
-cd ~/code/ga/lectures
+cd ~/ga/lectures
 ```
 
 ### Step 2
@@ -58,21 +58,21 @@ cd ~/code/ga/lectures
 Using the URL from GitHub, clone the repository:
 
 ```bash
-git clone https://github.com/<original-author>/my-project.git
+git clone https://github.com/<original-author>/my-first-repo.git
 ```
 
-Do not copy the above command. It will not work. Your username will replace `<original-author>` in the URL above.  Also make sure `my-project.git` matches the name that you gave the repo when you were creating it
+Do not copy the above command. It will not work. Your username will replace `<original-author>` in the URL above.  Also make sure `my-first-repo.git` matches the name that you gave the repo when you were creating it
 
 > 🧠 When you clone a repository, a directory matching the repository's name on GitHub will be created automatically.
 >
-> For example, when we clone the `my-project` repo, all the files in that repo will be copied into a new `my-project` directory. This directory will be in our `~/code/ga/lectures` directory.
+> For example, when we clone the `my-first-repo` repo, all the files in that repo will be copied into a new `my-first-repo` directory. This directory will be in our `~/ga/lectures` directory.
 
 ### Step 3
 
 Navigate into the new directory and open it in VS Code:
 
 ```bash
-cd my-project
+cd my-first-repo
 code . 
 ```
 

@@ -9,6 +9,14 @@
 
 Version control keeps track of changes made to files over time. It also makes working in teams easier because it enables people to work on the same project without overriding each other's changes.
 
+Think of it like Microsoft Word's "Track Changes" feature, but more powerful. Just as Word allows you to:
+- See who made what changes and when
+- Accept or reject specific changes
+- Revert to previous versions of your document
+- See comments and suggestions from collaborators
+
+Git does all of this for your code, but with additional features for managing complex projects and multiple contributors simultaneously.
+
 ## Why use version control?
 
 As developers, version control lets us:

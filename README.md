@@ -16,31 +16,15 @@ This module provides a comprehensive introduction to Git and GitHub, aimed at br
 | [GitHub Fundamentals](./github-fundamentals/README.md) | Clone a remote repository and open it in VS Code.                                            |
 | [Git Fundamentals](./git-fundamentals/README.md)       | Check the status of their local repository, as well as the list of remotes attached.         |
 | [Git Flow](./git-flow/README.md)                       | Stage and commit changes locally and push those changes to GitHub.                           |
-| **Total content**                                      |                                                                                              |
+| [Git Advanced Operations](./git-advanced/README.md)     | Create and manage branches, navigate commit history using git log, and perform checkouts.    |
+| [Lab Activity](./activities/README.md)                   | Practice Git and GitHub workflows with hands-on exercises and collaborative projects.        |
+
 
 ## References
 
 📖 [Reference Materials](./references/README.md)
 
-## Internal
 
 ### Prerequisites
 
 - Intro to the CLI
-
-### Course landing pages
-
-- [Default Landing Page](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/intro-to-git-and-github/canvas-landing-pages/fallback)
-- [SEB - Software Engineering Bootcamp](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/intro-to-git-and-github/canvas-landing-pages/seb)
-
-### Resources
-
-✏️ [Instructor Guide](./internal-resources/instructor-guide.md)
-
-🎥 [Video Hub](./internal-resources/video-hub.md)
-
-🏗️ [Release Notes](./internal-resources/release-notes.md)
-
----
-
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback)!**

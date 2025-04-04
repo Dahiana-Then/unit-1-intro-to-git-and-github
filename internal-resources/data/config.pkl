@@ -12,9 +12,9 @@ import "microlessons.pkl" as mls
 
 repo {
   // This name is shown in the header nav to navigate users home
-  friendlyName = "Intro to the CLI"
+  friendlyName = "Intro to Git and GitHub"
   // This must match the repo name as it appears on GitHub exactly
-  name = "intro-to-the-cli"
+  name = "intro-to-git-and-github"
   type = "Lesson"
 }
 
@@ -23,61 +23,22 @@ courses {
     name = "fallback"
     microlessons {
       // add microlessons here, in the order they should be delivered
-      mls.concepts
-      mls.fundamentals
-      mls.theFileSystem
-      mls.navigatingTheFileSystem
-      mls.manipulatingTheFileSystem
-      mls.theShell
-      mls.whatIsACommand
-      mls.theManCommand
-      mls.flags
-    }
-  }
-  new {
-    name = "fws"
-    microlessons {
-      // add microlessons here, in the order they should be delivered
-      mls.concepts
-      mls.fundamentals
-      mls.theFileSystem
-      mls.navigatingTheFileSystem
-      mls.manipulatingTheFileSystem
-      (mls.theShell) {
-        type = "Level Up content"
-      }
-      (mls.whatIsACommand) {
-        type = "Level Up content"
-      }
-      (mls.theManCommand) {
-        type = "Level Up content"
-      }
-      (mls.flags) {
-        type = "Level Up content"
-      }
+      mls.gitConcepts
+      mls.githubConcepts
+      mls.githubFundamentals
+      mls.gitFundamentals
+      mls.gitFlow
     }
   }
   new {
     name = "seb"
     microlessons {
       // add microlessons here, in the order they should be delivered
-      mls.concepts
-      mls.fundamentals
-      mls.theFileSystem
-      mls.navigatingTheFileSystem
-      mls.manipulatingTheFileSystem
-      (mls.theShell) {
-        type = "Level Up content"
-      }
-      (mls.whatIsACommand) {
-        type = "Level Up content"
-      }
-      (mls.theManCommand) {
-        type = "Level Up content"
-      }
-      (mls.flags) {
-        type = "Level Up content"
-      }
+      mls.gitConcepts
+      mls.githubConcepts
+      mls.githubFundamentals
+      mls.gitFundamentals
+      mls.gitFlow
     }
   }
 }
