@@ -129,7 +129,7 @@ This command will not typically ask you if you "really want to delete." It will 
 
 <hr>
 
-# You are done with homework :wink:, now lets submit it.
+# You are done with homework, now lets submit it.
 
 ### Commit and push your updated code:
 
