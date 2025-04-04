@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="120">
+    <style>
+        .hero-container {
+            fill: #24292F;
+        }
+        .hero-text {
+            fill: white;
+            font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+            font-size: 28px;
+            font-weight: 600;
+        }
+        .logo {
+            transform: translate(20, 10);
+        }
+    </style>
+
+    <rect class="hero-container" width="100%" height="120" rx="5"/>
+    
+
+    <image href="https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/assets/hero-logo.png" x="0" y="0" width="200" height="150" />
+    
+    <text class="hero-text" x="140" y="70">Intro to the CLI</text>
+</svg> 

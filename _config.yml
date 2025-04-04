@@ -1,0 +1,5 @@
+kramdown:
+  syntax_highlighter_opts:
+    disable : true
+
+baseurl: "/SEB-with-Js-Ts-Java-React-Indeed/Unit-1-intro-to-cli"
